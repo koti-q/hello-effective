@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Docker
+*.log
+.env.local
+
+# OTHER
+.vscode/
+.DS_Store
